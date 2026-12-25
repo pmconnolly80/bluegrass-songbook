@@ -11,22 +11,20 @@ item below is an outcome that one or more issues deliver.
 ## Now
 
 **A player is never fooled by the screen on a phone at the jam.** Remove the rough edges
-a player meets:
+a player meets, and let the songbook open from the phone's home screen:
 
-- The key a player picks on a song opened from the Songbook being lost when they move
-  to the next song ([#9](https://github.com/pmconnolly80/bluegrass-songbook/issues/9)).
 - A capo choice, or a key changed on a song of the week's list, not showing in a second
   open tab of the same browser until it is reloaded
   ([#10](https://github.com/pmconnolly80/bluegrass-songbook/issues/10)).
+- A home-screen icon and manifest, so the songbook installs like an app and opens from the
+  phone's home screen ([#14](https://github.com/pmconnolly80/bluegrass-songbook/issues/14)).
 
 ## Next
 
-**Adding a chart and installing the app are easy.**
+**Adding a chart is easy.**
 
 - A helper that does the three steps of adding a chart, so a chart writer cannot miss one
   ([#15](https://github.com/pmconnolly80/bluegrass-songbook/issues/15)).
-- A home-screen icon and manifest, so the songbook installs like an app and opens from the
-  phone's home screen ([#14](https://github.com/pmconnolly80/bluegrass-songbook/issues/14)).
 
 ## Later
 
