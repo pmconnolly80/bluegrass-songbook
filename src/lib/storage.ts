@@ -6,6 +6,12 @@
 export type KeyValueStorage = {
   read(): string | null;
   write(value: string): void;
+  /**
+   * Calls `listener` with the value another tab of this browser has just written
+   * (null if it removed it), until the returned function is called. The tab that
+   * writes is not told of its own write: the browser does not.
+   */
+  subscribe(listener: (value: string | null) => void): () => void;
 };
 
 export function memoryStorage(initial: string | null = null): KeyValueStorage {
@@ -15,6 +21,8 @@ export function memoryStorage(initial: string | null = null): KeyValueStorage {
     write: (next) => {
       value = next;
     },
+    // Memory belongs to one page, so no other tab can write to it.
+    subscribe: () => () => {},
   };
 }
 
@@ -57,6 +65,28 @@ export function browserStorage(storageKey: string): KeyValueStorage {
         degraded = true;
         fallback.write(value);
       }
+    },
+    // The browser's own "storage" event, sent to every other tab when a value in
+    // `localStorage` changes. Its key is null when another tab cleared everything,
+    // and its new value is null when another tab removed this key. Listening can
+    // fail (no window, or a window that will not listen); then there is nothing
+    // to hear and the page carries on, as it does for reading and writing.
+    subscribe(listener) {
+      const onStorage = (event: StorageEvent) => {
+        if (event.key === null || event.key === storageKey) listener(event.newValue);
+      };
+      try {
+        window.addEventListener("storage", onStorage);
+      } catch {
+        return () => {};
+      }
+      return () => {
+        try {
+          window.removeEventListener("storage", onStorage);
+        } catch {
+          // Nothing was listening to stop.
+        }
+      };
     },
   };
 }
