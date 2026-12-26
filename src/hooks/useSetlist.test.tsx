@@ -17,7 +17,8 @@ const LIST_ID = listId(LIST);
  * The hook as it renders once, with `saved` as the record in this phone's storage and
  * `act` called once, during that render, with what the hook gives a screen.
  *
- * The test setup has no DOM, so nothing can be tapped. React lets a component set
+ * This file runs without a page, so nothing can be tapped (`tabSync.test.tsx` is the
+ * one that runs the hooks on a simulated page). React lets a component set
  * state while it renders and renders it again at once, so two calls to `setKey` made
  * together behave as two taps handled in one render: the case where a key change
  * built from a value captured earlier would lose the first. Effects do not run in a
