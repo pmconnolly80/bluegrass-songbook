@@ -1,7 +1,7 @@
 # 0014 Hook tests run on a simulated page
 
 Status: Accepted
-Date recorded: 2026-12-24
+Date recorded: 2026-12-25
 Carried by: [issue #10](https://github.com/pmconnolly80/bluegrass-songbook/issues/10), delivered by [pull request #75](https://github.com/pmconnolly80/bluegrass-songbook/pull/75)
 
 ## Context
@@ -30,7 +30,7 @@ simulated page with real storage events. The tests check what is in `localStorag
 spy on its methods: under `happy-dom` a spy on `Storage.prototype.setItem` passed in a full
 run and failed alone.
 
-The maintainer asked for this record and, on 2026-12-24, that a decision record be written
+The maintainer asked for this record and, on 2026-12-25, that a decision record be written
 every time a dependency is added.
 
 ## Consequences
@@ -40,7 +40,7 @@ every time a dependency is added.
 - The tool is never shipped; the built page and its size are unchanged. It adds `happy-dom`
   and six packages (`ws`, `entities`, `whatwg-mimetype`, `buffer-image-size` and two
   `@types`), all MIT or BSD-2, none with install scripts. `npm audit` found nothing on
-  2026-12-24. npm lists one maintainer for `happy-dom`.
+  2026-12-25. npm lists one maintainer for `happy-dom`.
 - A simulated browser can fetch and run scripts if a test asks it to. None of ours does,
   and the page's own promise of no network calls
   ([0002](0002-no-accounts-and-no-network-calls.md)) is about the shipped page, which
