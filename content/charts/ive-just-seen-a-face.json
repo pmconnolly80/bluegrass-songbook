@@ -1,0 +1,44 @@
+{
+  "title": "I've Just Seen a Face",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V",
+          "I"
+        ]
+      ]
+    }
+  ]
+}

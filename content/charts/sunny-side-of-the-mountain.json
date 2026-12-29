@@ -1,0 +1,50 @@
+{
+  "title": "Sunny Side of the Mountain",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

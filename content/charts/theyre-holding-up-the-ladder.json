@@ -1,0 +1,38 @@
+{
+  "title": "They're Holding Up the Ladder",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV",
+          "I"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "I'll Never Shed Another Tear",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

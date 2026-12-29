@@ -1,0 +1,64 @@
+{
+  "title": "Are You Washed in the Blood",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

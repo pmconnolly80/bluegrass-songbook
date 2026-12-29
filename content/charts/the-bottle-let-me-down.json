@@ -1,0 +1,33 @@
+{
+  "title": "The Bottle Let Me Down",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "V7"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V7"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V7"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

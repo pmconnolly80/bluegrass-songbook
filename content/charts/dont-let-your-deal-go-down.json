@@ -1,0 +1,36 @@
+{
+  "title": "Don't Let Your Deal Go Down",
+  "defaultKey": "A",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ]
+      ]
+    }
+  ]
+}

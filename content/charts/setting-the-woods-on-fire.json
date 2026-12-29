@@ -1,0 +1,36 @@
+{
+  "title": "Setting the Woods on Fire",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

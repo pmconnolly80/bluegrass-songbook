@@ -1,0 +1,38 @@
+{
+  "title": "Ballad of Jed Clampett",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "ii",
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

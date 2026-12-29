@@ -1,0 +1,68 @@
+{
+  "title": "The Whisky Ain't Working Any More",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "VI",
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

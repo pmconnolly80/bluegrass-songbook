@@ -1,0 +1,38 @@
+{
+  "title": "Preachin' Prayin' Singin'",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "II",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V",
+          "I"
+        ]
+      ]
+    }
+  ]
+}

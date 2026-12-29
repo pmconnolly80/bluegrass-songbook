@@ -1,0 +1,39 @@
+{
+  "title": "Ain't No Grave",
+  "defaultKey": "D",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "ii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "ii",
+          "V"
+        ],
+        [
+          "VI",
+          "ii"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V",
+          "ii"
+        ]
+      ]
+    }
+  ]
+}

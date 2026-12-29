@@ -1,0 +1,48 @@
+{
+  "title": "Foggy Mountain Special",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

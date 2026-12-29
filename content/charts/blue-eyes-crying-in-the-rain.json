@@ -1,0 +1,58 @@
+{
+  "title": "Blue Eyes Crying in the Rain",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

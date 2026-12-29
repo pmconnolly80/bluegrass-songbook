@@ -1,0 +1,54 @@
+{
+  "title": "Thing Called Love",
+  "defaultKey": "D",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "iii",
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "iii",
+          "vi"
+        ],
+        [
+          "ii",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "ii",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

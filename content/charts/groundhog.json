@@ -1,0 +1,39 @@
+{
+  "title": "Groundhog",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "V",
+          "I"
+        ]
+      ]
+    }
+  ]
+}

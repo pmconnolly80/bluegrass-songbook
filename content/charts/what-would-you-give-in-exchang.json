@@ -1,0 +1,36 @@
+{
+  "title": "What Would You Give in Exchang",
+  "defaultKey": "D",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

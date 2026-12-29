@@ -1,0 +1,40 @@
+{
+  "title": "Looking Out My Backdoor",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "V",
+          "V7"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "V7",
+          "I"
+        ]
+      ]
+    }
+  ]
+}

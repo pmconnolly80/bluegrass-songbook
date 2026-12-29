@@ -1,0 +1,60 @@
+{
+  "title": "Foggy Mountain Breakdown",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "iii"
+        ],
+        [
+          "V"
+        ],
+        [
+          "iii"
+        ],
+        [
+          "V"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

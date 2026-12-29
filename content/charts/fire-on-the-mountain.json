@@ -1,0 +1,61 @@
+{
+  "title": "Fire on the Mountain",
+  "defaultKey": "E",
+  "mode": "aeolian",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ],
+        [
+          "bIII"
+        ],
+        [
+          "bVII"
+        ],
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ],
+        [
+          "iv"
+        ],
+        [
+          "bVI",
+          "i"
+        ],
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ],
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ],
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ],
+        [
+          "i"
+        ],
+        [
+          "bVI"
+        ]
+      ]
+    }
+  ]
+}

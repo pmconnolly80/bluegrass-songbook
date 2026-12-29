@@ -1,0 +1,56 @@
+{
+  "title": "Angels, Rock Me to Sleep",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Salty Dog",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I",
+          "vi"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

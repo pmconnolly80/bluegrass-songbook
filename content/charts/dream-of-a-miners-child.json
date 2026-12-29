@@ -1,0 +1,38 @@
+{
+  "title": "Dream of a Miner's Child",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

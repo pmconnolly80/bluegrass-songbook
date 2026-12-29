@@ -1,0 +1,31 @@
+{
+  "title": "Kansas City",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V",
+          "IV"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

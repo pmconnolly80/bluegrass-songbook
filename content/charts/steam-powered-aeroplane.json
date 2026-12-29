@@ -1,0 +1,48 @@
+{
+  "title": "Steam Powered Aeroplane",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "iii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "I"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "iii"
+        ]
+      ]
+    }
+  ]
+}

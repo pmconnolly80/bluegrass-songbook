@@ -1,0 +1,53 @@
+{
+  "title": "Nothing Ever Hurt Me",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "VI"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "II",
+          "V"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

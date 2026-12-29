@@ -1,0 +1,66 @@
+{
+  "title": "I Feel Closer to Heaven Everyday",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi",
+          "V"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "vi",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

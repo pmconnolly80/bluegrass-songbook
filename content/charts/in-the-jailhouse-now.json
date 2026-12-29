@@ -1,0 +1,62 @@
+{
+  "title": "In the Jailhouse Now",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "II"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Hear the Willow Cry",
+  "defaultKey": "E",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "V"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "V"
+        ],
+        [
+          "II"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "III",
+          "VII"
+        ],
+        [
+          "V"
+        ],
+        [
+          "vi"
+        ]
+      ]
+    }
+  ]
+}

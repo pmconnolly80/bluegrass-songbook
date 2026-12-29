@@ -1,0 +1,38 @@
+{
+  "title": "Can You Run",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I",
+          "vi"
+        ],
+        [
+          "iii"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV",
+          "ii"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ]
+      ]
+    }
+  ]
+}

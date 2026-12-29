@@ -1,0 +1,38 @@
+{
+  "title": "Lonesome Pine",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "IV",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "iii"
+        ],
+        [
+          "IV",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

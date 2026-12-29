@@ -1,0 +1,64 @@
+{
+  "title": "Lonesome Ruben",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II",
+          "VI"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II",
+          "VI"
+        ],
+        [
+          "II"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "I'll Go to My Grave Loving You",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I",
+          "IV"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "II"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "V"
+        ],
+        [
+          "V"
+        ]
+      ]
+    }
+  ]
+}

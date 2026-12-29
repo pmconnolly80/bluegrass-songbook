@@ -1,0 +1,63 @@
+{
+  "title": "Wayfaring Stranger",
+  "defaultKey": "C",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "I"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV",
+          "I"
+        ],
+        [
+          "III"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "ii"
+        ],
+        [
+          "vi",
+          "ii"
+        ],
+        [
+          "III",
+          "vi"
+        ],
+        [
+          "vi"
+        ]
+      ]
+    }
+  ]
+}

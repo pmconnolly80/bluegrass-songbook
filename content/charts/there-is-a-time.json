@@ -1,0 +1,37 @@
+{
+  "title": "There Is a Time",
+  "defaultKey": "A",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "vi"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "IV",
+          "V"
+        ],
+        [
+          "vi"
+        ]
+      ]
+    }
+  ]
+}

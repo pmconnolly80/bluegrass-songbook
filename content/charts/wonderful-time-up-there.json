@@ -1,0 +1,67 @@
+{
+  "title": "Wonderful Time Up There",
+  "defaultKey": "G",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "ii"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "V"
+        ],
+        [
+          "I"
+        ],
+        [
+          "I",
+          "VI"
+        ],
+        [
+          "I"
+        ],
+        [
+          "IV",
+          "ii"
+        ],
+        [
+          "I"
+        ],
+        [
+          "V",
+          "I"
+        ],
+        [
+          "I",
+          "V"
+        ],
+        [
+          "I"
+        ]
+      ]
+    }
+  ]
+}

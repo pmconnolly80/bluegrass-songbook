@@ -1,0 +1,60 @@
+{
+  "title": "Amazing Grace (House Rising Sun)",
+  "defaultKey": "A",
+  "mode": "major",
+  "sections": [
+    {
+      "label": "Song",
+      "bars": [
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "II"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "III"
+        ],
+        [
+          "III"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "I"
+        ],
+        [
+          "II"
+        ],
+        [
+          "IV"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "III"
+        ],
+        [
+          "vi"
+        ],
+        [
+          "III"
+        ]
+      ]
+    }
+  ]
+}
